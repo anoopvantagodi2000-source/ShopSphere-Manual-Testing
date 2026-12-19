@@ -1,0 +1,27 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE files
+.idea/
+.vscode/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+~$*.xlsx
+
+# Excel temporary files
+*.xlsx~
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Test execution temporary files
+test-output/
